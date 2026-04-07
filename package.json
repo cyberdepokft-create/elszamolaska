@@ -1,0 +1,14 @@
+{
+  "name": "cyber-depo-elszamolas-netlify",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^8.0.0"
+  },
+  "scripts": {
+    "build": "echo 'no build step'"
+  }
+}
